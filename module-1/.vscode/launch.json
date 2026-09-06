@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run EckertFourCards",
+            "request": "launch",
+            "mainClass": "EckertFourCards",
+            "cwd": "${workspaceFolder}",
+            "vmArgs": "--module-path \"C:/javafx-sdk-26.0.2/lib\" --add-modules javafx.controls"
+        }
+    ]
+}
