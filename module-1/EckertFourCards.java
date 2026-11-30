@@ -1,8 +1,8 @@
 /* Author: Wade Eckert
  * Course: CSD 420 - Advanced Java Programming
- * Professor: Professor Tedi Pano
+ * Professor: Professor Darrell Payne
  * Assignment: Module 1.3 - Random Card Display
- * Date: September 6, 2026
+ * Date: November 30, 2026
  *
  * Description:
  * This program displays four randomly selected cards from a standard
